@@ -1,0 +1,12 @@
+HISTORIAL CLINICO COMPLETO
+Identificacion: 122
+
+Tiquete: T2 | Paciente: Sofia A | Resultado: En atención
+Medico: Ale
+Diagnostico: Dolor abdominal agudo
+Medicamentos: Ibuprofeno
+Observaciones: Paciente presenta dolor en la parte baja del abdomen. Se recomienda reposo y seguimiento médico.
+Procedimientos: Evaluación médica, control de signos vitales y seguimiento de evolución.
+Espacio: Sala de emergencia 4
+Costo: 20000.0
+

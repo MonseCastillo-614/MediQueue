@@ -1,6 +1,15 @@
 HISTORIAL CLINICO COMPLETO
 Identificacion: 111
 
+Tiquete: T1 | Paciente: Jose N | Resultado: Finalizada
+Medico: Dr. House
+Diagnostico: Pendiente
+Medicamentos: Pendiente
+Observaciones: Pendiente
+Procedimientos: Pendiente
+Espacio: Consultorio 1
+Costo: 0.0
+
 Tiquete: T1 | Paciente: Jose N | Resultado: En atención
 Medico: Dr. Prueba
 Diagnostico: Infección respiratoria
